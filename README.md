@@ -1,75 +1,139 @@
+<div align="center">
 
-# Naeem Ur Rehman
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,100:65A30D&height=230&section=header&text=NAEEM%20UR%20REHMAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ENVIRONMENTAL%20SCIENCE%20%7C%20SUSTAINABILITY%20%7C%20TECHNOLOGY&descSize=14&descColor=E8F5B8&descAlignY=60"/>
 
-### Environmental Scientist | Sustainability | Open-Source Technology
+<p>
+  <strong>🌱 Environmental Scientist | Sustainability Researcher | Software Enthusiast</strong>
+</p>
 
-I am an Environmental Scientist interested in combining science, technology, and innovation to develop practical solutions for a more sustainable future.
+<p>
+  <img src="https://img.shields.io/badge/Environmental%20Science-166534?style=for-the-badge&logo=leaflet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sustainability-65A30D?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-FACC15?style=for-the-badge&logo=python&logoColor=26382B"/>
+</p>
 
-I enjoy exploring environmental assessment, Life Cycle Assessment (LCA), and open-source software.
-
----
-
-## About Me
-
-- 🌱 Environmental Scientist
-- ♻️ Interested in Life Cycle Assessment (LCA)
-- 🌍 Passionate about environmental sustainability
-- 🐍 Exploring Python and open-source development
-- 🔬 Interested in ISO 14040 and ISO 14044 standards
-- 🏢 Associated with NielloSoft
+</div>
 
 ---
 
-## Featured Project
+## 🌿 ABOUT ME
 
-### [♻️ Cyclia](https://github.com/pdnaeem/cyclia)
+I am an **Environmental Scientist** interested in the intersection of environmental research, sustainability, and technology.
 
-An open-source Life Cycle Assessment (LCA) software project designed for students, researchers, and consultants.
+My interests include developing practical software solutions for environmental assessment, improving access to scientific tools, and exploring how technology can support more sustainable decision-making.
 
-**Highlights**
-- LCA workflow without programming
-- Environmental impact assessment
-- ISO 14040 / 14044 workflow
-- EPD-related applications
-
-**Primary Language:** Python
-
-[Explore Cyclia →](https://github.com/pdnaeem/cyclia)
+I am particularly interested in **Life Cycle Assessment (LCA)** and the development of accessible, open-source environmental software.
 
 ---
 
-## Areas of Interest
+## 🍃 AREAS OF INTEREST
 
-| Area | Focus |
-|---|---|
-| 🌱 Environmental Science | Environmental assessment |
-| ♻️ Sustainability | Sustainable development |
-| 🔬 Life Cycle Assessment | LCA methodologies |
-| 📊 Environmental Data | Data analysis |
-| 💻 Open Source | Scientific software |
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🌍 Environmental Science
 
-## Technology & Tools
+- Environmental Science
+- Sustainability Research
+- Life Cycle Assessment (LCA)
+- Environmental Assessment
+- Environmental Impact Assessment
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
----
+### 💻 Technology & Computing
 
-## GitHub Statistics
+- Python Programming
+- Open-Source Software
+- Scientific Computing
+- Environmental Data
+- Software for Research
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pdnaeem&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pdnaeem&layout=compact&hide_border=true&theme=default)
-
----
-
-## Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-pdnaeem-181717?style=flat-square&logo=github)](https://github.com/pdnaeem)
+</td>
+</tr>
+</table>
 
 ---
 
-*Building a more sustainable future through science, technology, and innovation.* 🌍
+## 🧪 FEATURED PROJECT
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### 🌱 CYCLIA
+
+**Environmental Software · Open Source**
+
+A software project focused on **Life Cycle Assessment** and environmental impact assessment.
+
+The project reflects my interest in bringing environmental science and software development together to make scientific assessment tools more accessible.
+
+**Primary Technology**
+
+![Python](https://img.shields.io/badge/Python-166534?style=flat-square&logo=python&logoColor=FACC15)
+
+<a href="https://github.com/pdnaeem/cyclia">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-65A30D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ TECHNOLOGY & TOOLS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-166534?style=for-the-badge&logo=python&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/Git-166534?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-166534?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-65A30D?style=for-the-badge&logo=linux&logoColor=white"/>
+
+</div>
+
+---
+
+## 📊 GITHUB OVERVIEW
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=pdnaeem&show_icons=true&hide_border=true&bg_color=F4FAEF&title_color=166534&text_color=26382B&icon_color=65A30D"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdnaeem&layout=compact&hide_border=true&bg_color=F4FAEF&title_color=166534&text_color=26382B"/>
+
+<br/><br/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=pdnaeem&hide_border=true&background=F4FAEF&ring=65A30D&fire=EAB308&currStreakLabel=166534&sideLabels=46634E&currStreakNum=14532D&sideNums=14532D&dates=718096"/>
+
+</div>
+
+---
+
+## 🌳 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pdnaeem&bg_color=F4FAEF&color=26382B&line=4D9A55&point=EAB308&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:65A30D,100:064E3B&height=120&section=footer"/>
+
+### 🌱 RESEARCH. DEVELOP. IMPROVE.
+
+**Environmental Science × Sustainability × Technology**
+
+<sub>NAEEM UR REHMAN · GITHUB</sub>
+
+</div>
