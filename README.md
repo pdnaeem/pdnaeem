@@ -1,139 +1,75 @@
 
-<!-- ================= HEADER ================= -->
+# Naeem Ur Rehman
 
-<div align="center">
+### Environmental Scientist | Sustainability | Open-Source Technology
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:001F17,30:006B3C,70:32CD32,100:9CFF57&height=220&section=header&text=NAEEM%20UR%20REHMAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=ENVIRONMENTAL%20SCIENTIST%20%7C%20TECH%20%7C%20SUSTAINABILITY&descSize=14&descAlignY=58&animation=fadeIn"/>
+I am an Environmental Scientist interested in combining science, technology, and innovation to develop practical solutions for a more sustainable future.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+a+Greener+Future+%F0%9F%8C%B1;Environmental+Science+%2B+Technology;Sustainability+%7C+Innovation+%7C+Impact" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Environmental%20Scientist-00C853?style=for-the-badge&logo=leaflet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Sustainability-228B22?style=for-the-badge&logo=leaflet&logoColor=white"/>
-
-</div>
+I enjoy exploring environmental assessment, Life Cycle Assessment (LCA), and open-source software.
 
 ---
 
-<!-- ================= ABOUT ================= -->
+## About Me
 
-<h2 align="center">🌿 ABOUT ME</h2>
-
-<div align="center">
-
-### Hi, I'm Naeem Ur Rehman 👋
-
-**Environmental Scientist | Technology Enthusiast | Sustainability Advocate**
-
-I am passionate about combining environmental science and technology to create innovative solutions for a sustainable future.
-
-</div>
-
-- 🌍 Interested in environmental sustainability and climate solutions.
-- 🌱 Exploring Life Cycle Assessment (LCA).
-- 🐍 Working with Python and open-source technologies.
-- ♻️ Interested in ISO 14040 / 14044 and environmental product assessment.
-- 🚀 Building technology-driven environmental solutions.
+- 🌱 Environmental Scientist
+- ♻️ Interested in Life Cycle Assessment (LCA)
+- 🌍 Passionate about environmental sustainability
+- 🐍 Exploring Python and open-source development
+- 🔬 Interested in ISO 14040 and ISO 14044 standards
+- 🏢 Associated with NielloSoft
 
 ---
 
-<!-- ================= FEATURED PROJECT ================= -->
+## Featured Project
 
-<h2 align="center">🚀 FEATURED PROJECT</h2>
+### [♻️ Cyclia](https://github.com/pdnaeem/cyclia)
 
-<div align="center">
+An open-source Life Cycle Assessment (LCA) software project designed for students, researchers, and consultants.
 
-<a href="https://github.com/pdnaeem/cyclia">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=pdnaeem&repo=cyclia&theme=chartreuse-dark&hide_border=true&bg_color=071A12" />
-</a>
+**Highlights**
+- LCA workflow without programming
+- Environmental impact assessment
+- ISO 14040 / 14044 workflow
+- EPD-related applications
 
-### ♻️ CYCLIA
+**Primary Language:** Python
 
-Open-source Life Cycle Assessment software designed to simplify environmental impact assessment.
-
-**Technology:** Python
-
-<a href="https://github.com/pdnaeem/cyclia">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-00C853?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+[Explore Cyclia →](https://github.com/pdnaeem/cyclia)
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+## Areas of Interest
 
-<h2 align="center">💻 TECHNOLOGIES & INTERESTS</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,github,git,vscode,linux&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Life%20Cycle%20Assessment-228B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/Environmental%20Science-00A86B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Sustainability-39FF14?style=flat-square"/>
-<img src="https://img.shields.io/badge/EPD-006400?style=flat-square"/>
-
-</div>
+| Area | Focus |
+|---|---|
+| 🌱 Environmental Science | Environmental assessment |
+| ♻️ Sustainability | Sustainable development |
+| 🔬 Life Cycle Assessment | LCA methodologies |
+| 📊 Environmental Data | Data analysis |
+| 💻 Open Source | Scientific software |
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+## Technology & Tools
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pdnaeem&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=071A12&title_color=39FF14&icon_color=39FF14&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdnaeem&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=071A12&title_color=39FF14&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=pdnaeem&theme=dark&hide_border=true&background=071A12&ring=39FF14&fire=39FF14&currStreakLabel=39FF14"/>
-
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-<!-- ================= CONTRIBUTIONS ================= -->
+## GitHub Statistics
 
-<h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pdnaeem&show_icons=true&hide_border=true&theme=default)
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pdnaeem&bg_color=071A12&color=39FF14&line=32CD32&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pdnaeem&layout=compact&hide_border=true&theme=default)
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## Connect
 
-<h2 align="center">🤝 CONNECT WITH ME</h2>
-
-<div align="center">
-
-<a href="https://github.com/pdnaeem">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/pdnaeem?tab=repositories">
-<img src="https://img.shields.io/badge/My%20Repositories-00C853?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-pdnaeem-181717?style=flat-square&logo=github)](https://github.com/pdnaeem)
 
 ---
 
-<div align="center">
-
-### 🌍 "Building a sustainable future, one innovation at a time."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9CFF57,50:008F39,100:001F17&height=120&section=footer"/>
-
-</div>
+*Building a more sustainable future through science, technology, and innovation.* 🌍
