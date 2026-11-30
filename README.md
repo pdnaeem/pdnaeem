@@ -120,7 +120,7 @@ The project reflects my interest in bringing environmental science and software 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pdnaeem&bg_color=F4FAEF&color=26382B&line=4D9A55&point=EAB308&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pdnaeem&bg_color=F4FAEF&color=26382B&line=4D9A55&point=EAB308&area=true&hide_border=true"/>
 
 </div>
 
